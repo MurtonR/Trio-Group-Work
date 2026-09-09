@@ -1,0 +1,16 @@
+Capacitor:
+
+Main purpose is Capacitance (The ability to store energy)
+
+Capacitors work by having a dielectric made of a non conductive track that has weakly bonded material, when voltage is applied across these plates, positive charge on one plate and negative on the other. The dielectric prevents the current from flowing between and this causes the energy to be stored in the capacitor.
+
+
+This allows the capacitor to stop the flow of current until it its current energy storage is reached, at which point it acts like an open circuit.
+
+A capacitor will release this stored energy when the voltage drops, this is very useful if there are drops in voltage suddenly, as the stored energy will be immediately added to the circuit, making up for the decrease and maintaining voltage stability.
+
+The amount of energy a capacitor can store is based on its Capacitance and the current voltage ((0.5)CV^2), the capacitance DOES NOT change, and too much voltage can damage or destroy a capacitor. 
+
+
+Additionally should the voltage in a circuit spike the maximum energy stored in the capacitor increases in proportion to the voltage, absorbing the shock and resists the voltage drop by supplying energy as the voltage decreases.
+

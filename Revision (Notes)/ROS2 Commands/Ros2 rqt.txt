@@ -1,0 +1,15 @@
+Ros2 rqt:
+
+To open rqt use:
+
+-rqt
+
+
+To open rqt graph use:
+
+-rqt_graph
+
+
+To open rqt console use:
+
+-ros2 run rqt_console rqt_console

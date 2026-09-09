@@ -1,0 +1,23 @@
+ROS2 Colcon:
+
+Install Colcon using:
+
+-pip install -U colcon-common-extensions
+
+
+Create a workspace by using:
+
+-md \dev\ros2_ws\src
+ cd \dev\ros2_ws
+
+This creates a workspace with one empty director 'src' 
+
+
+Clone the examples repository into the 'src' directory
+
+-git clone https://github.com/ros2/examples src/examples -b kilted
+
+
+Run "colcon build" in the root of the workspace:
+
+-colcon build --symlink-install --merge-install
